@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>サンプル商事 売上明細照会</title>
+<style>body{font-family:sans-serif;margin:2em;color:#222}table{border-collapse:collapse}
+th,td{border:1px solid #999;padding:4px 8px}th{background:#e8eaf6}td.num{text-align:right}
+nav a,nav span{margin-right:1em}.note{color:#666;font-size:90%}</style>
+</head>
+<body>
+<h1>サンプル商事 売上明細照会</h1>
+<p class="note">研修用の練習ページです。表示しているのは架空の会社のデータです。</p>
+<form id="search" onsubmit="location.href=document.getElementById('month').value + '/page-1.html'; return false;">
+<label for="month">対象月</label>
+<select id="month" name="month">
+<option value="2025-01">2025年1月</option>
+<option value="2025-02">2025年2月</option>
+<option value="2025-03">2025年3月</option>
+<option value="2025-04">2025年4月</option>
+<option value="2025-05">2025年5月</option>
+<option value="2025-06">2025年6月</option>
+<option value="2025-07">2025年7月</option>
+<option value="2025-08">2025年8月</option>
+<option value="2025-09">2025年9月</option>
+<option value="2025-10">2025年10月</option>
+<option value="2025-11">2025年11月</option>
+<option value="2025-12">2025年12月</option>
+<option value="2026-01">2026年1月</option>
+<option value="2026-02">2026年2月</option>
+<option value="2026-03">2026年3月</option>
+<option value="2026-04">2026年4月</option>
+<option value="2026-05">2026年5月</option>
+<option value="2026-06">2026年6月</option>
+<option value="2026-07">2026年7月</option>
+<option value="2026-08">2026年8月</option>
+<option value="2026-09">2026年9月</option>
+<option value="2026-10">2026年10月</option>
+</select>
+<button type="submit" id="show">表示</button>
+</form>
+<h2>月の一覧</h2>
+<ul>
+<li><a href="2025-01/page-1.html">2025年1月（76件）</a></li>
+<li><a href="2025-02/page-1.html">2025年2月（80件）</a></li>
+<li><a href="2025-03/page-1.html">2025年3月（135件）</a></li>
+<li><a href="2025-04/page-1.html">2025年4月（117件）</a></li>
+<li><a href="2025-05/page-1.html">2025年5月（98件）</a></li>
+<li><a href="2025-06/page-1.html">2025年6月（88件）</a></li>
+<li><a href="2025-07/page-1.html">2025年7月（91件）</a></li>
+<li><a href="2025-08/page-1.html">2025年8月（85件）</a></li>
+<li><a href="2025-09/page-1.html">2025年9月（123件）</a></li>
+<li><a href="2025-10/page-1.html">2025年10月（169件）</a></li>
+<li><a href="2025-11/page-1.html">2025年11月（99件）</a></li>
+<li><a href="2025-12/page-1.html">2025年12月（127件）</a></li>
+<li><a href="2026-01/page-1.html">2026年1月（140件）</a></li>
+<li><a href="2026-02/page-1.html">2026年2月（124件）</a></li>
+<li><a href="2026-03/page-1.html">2026年3月（127件）</a></li>
+<li><a href="2026-04/page-1.html">2026年4月（142件）</a></li>
+<li><a href="2026-05/page-1.html">2026年5月（135件）</a></li>
+<li><a href="2026-06/page-1.html">2026年6月（136件）</a></li>
+<li><a href="2026-07/page-1.html">2026年7月（164件）</a></li>
+<li><a href="2026-08/page-1.html">2026年8月（125件）</a></li>
+<li><a href="2026-09/page-1.html">2026年9月（148件）</a></li>
+<li><a href="2026-10/page-1.html">2026年10月（156件）</a></li>
+</ul>
+</body>
+</html>
