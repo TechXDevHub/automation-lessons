@@ -18,7 +18,7 @@
 | 04 Power Platform | #9〜#11 | ✍（座学＋設計演習） | なし（職場・学校のアカウントが必要なため） |
 | 05 SQL | #12 | 🖐 | SQLite、DB Browser for SQLite |
 | 06 データ基盤 | #13〜#16 | 🖐 | BigQuery サンドボックス、Snowflake トライアル、Databricks Free Edition |
-| 07 BI | #17〜#20 | #17 ✍、#18〜#20 🖐 | Tableau Public（Tableau Desktop の無料版）、Looker Studio |
+| 07 BI | #17〜#20 | #17 ✍、#18〜#20 🖐 | Tableau Public（Tableau Desktop の無料版）、Data Studio（旧 Looker Studio） |
 | 08 総合演習 | #21〜#23 | 🖐＋✍ | 上記の組み合わせ |
 
 ### 共通のサンプルデータ
@@ -60,7 +60,7 @@
 | 時間 | 内容 |
 |---|---|
 | 9:00-10:30 | 業務自動化の種類：Excel マクロ、RPA、ローコード（アプリ・フロー）、システム間の API 連携。データ活用の流れ（集める→ためる→加工する→見る） |
-| 10:30-12:00 | 主なツールの位置づけ（Excel・Access／Power Automate Desktop・UiPath／Power Platform／SQL・BigQuery・Snowflake・Databricks／Power BI・Tableau・Looker Studio） |
+| 10:30-12:00 | 主なツールの位置づけ（Excel・Access／Power Automate Desktop・UiPath／Power Platform／SQL・BigQuery・Snowflake・Databricks／Power BI・Tableau・Data Studio） |
 | 13:00-14:30 | 業務の棚卸し：頻度・時間・ルールの明確さ・入力データの形・例外の多さ。✍ 架空の経理部の業務10件を評価する |
 | 14:30-16:00 | 業務フロー図の描き方（Mermaid）、自動化の効果の見積もり、野良ロボット・属人化を防ぐ管理の考え方 |
 
@@ -391,9 +391,9 @@
 
 ## 07 BI
 
-章の冒頭に「確認日」と、Tableau Public・Looker Studio の登録ページへのリンクを書く。Power BI Desktop は Windows 専用で、作ったレポートを共有するには職場のアカウントが必要なため、#17 で座学として扱う。
+章の冒頭に「確認日」と、Tableau Public・Data Studio の登録ページへのリンクを書く。Power BI Desktop は Windows 専用で、作ったレポートを共有するには職場のアカウントが必要なため、#17 で座学として扱う。
 
-> 要確認（教材を書く前に）：Looker Studio から BigQuery サンドボックスのプロジェクトにつなげるか。つなげない場合は、#13 の結果を CSV やスプレッドシートに書き出して使う。
+> 要確認（教材を書く前に）：Data Studio から BigQuery サンドボックスのプロジェクトにつなげるか。つなげない場合は、#13 の結果を CSV やスプレッドシートに書き出して使う。
 
 ### #17 Power BI とデータ可視化の基本 ✍
 
@@ -449,22 +449,22 @@
 1. 営業部長向けの売上ダッシュボードを仕上げる（80分）
 2. 振り返り（40分：ほかの受講者のダッシュボードとの比較）
 
-### #20 Looker Studio 🖐
+### #20 Data Studio 🖐
 
 **学習目標**
-- Looker Studio のデータソース・レポート・グラフの仕組みを説明できる
+- Data Studio のデータソース・レポート・グラフの仕組みを説明できる
 - BigQuery のデータからレポートを作り、共有の設定ができる
-- Power BI・Tableau・Looker Studio の違いと使い分けを説明できる
+- Power BI・Tableau・Data Studio の違いと使い分けを説明できる
 
 | 時間 | 内容 |
 |---|---|
-| 9:00-10:30 | Looker Studio の仕組み、🖐 BigQuery（#13 のビュー）への接続、データソースの項目の設定 |
+| 9:00-10:30 | Data Studio の仕組み、🖐 BigQuery（#13 のビュー）への接続、データソースの項目の設定 |
 | 10:30-12:00 | 🖐 グラフ・表・スコアカード、期間の指定、フィルター |
 | 13:00-14:30 | 🖐 計算フィールド、複数のデータソースの結合、レポートの共有と権限 |
 | 14:30-16:00 | BigQuery の処理量とレポートの関係、3つの BI ツールの比較 |
 
 **課題（2時間）**
-1. #19 と同じ指標のレポートを Looker Studio で作る（70分）
+1. #19 と同じ指標のレポートを Data Studio で作る（70分）
 2. 3つの BI ツールの比較表を仕上げる（30分）
 3. 振り返り（20分）
 
@@ -478,7 +478,7 @@
 |---|---|
 | 注文データを集める | UiPath（練習用サイトから取得して CSV に保存） |
 | ためる・加工する | BigQuery または Snowflake（SQL での変換） |
-| 見る | Tableau Public または Looker Studio |
+| 見る | Tableau Public または Data Studio |
 
 ### #21 総合演習①：設計とデータの収集 🖐＋✍
 

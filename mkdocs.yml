@@ -100,5 +100,42 @@ validation:
 # --- ナビゲーション（左サイドバー）------------------------------------------
 nav:
   - はじめに（研修スケジュール）: index.md
-  # - 01 章の名前:
-  #     - "#1 回の名前": 01_chapter/01_Lesson_Title.md
+
+  - 01 導入:
+      - "#1 業務自動化とデータ活用の全体像": 01_introduction/01_Automation_and_Data_Overview.md
+
+  - 02 Excel VBA・Access:
+      - "#2 Excel VBA①：基本文法": 02_excel_access/01_VBA_Basics.md
+      - "#3 Excel VBA②：実践的なマクロ": 02_excel_access/02_VBA_Practice.md
+      - "#4 Access": 02_excel_access/03_Access.md
+
+  - 03 RPA:
+      - "#5 RPAの全体像とPower Automate Desktop": 03_rpa/01_RPA_Overview_PAD.md
+      - "#6 UiPath①：Studio Webの基本": 03_rpa/02_UiPath_Basics.md
+      - "#7 UiPath②：Web画面とデータの処理": 03_rpa/03_UiPath_Web_and_Data.md
+      - "#8 UiPath③：例外処理と運用": 03_rpa/04_UiPath_Exceptions_and_Operation.md
+
+  - 04 Power Platform:
+      - "#9 Power Apps": 04_power_platform/01_Power_Apps.md
+      - "#10 Power Automate": 04_power_platform/02_Power_Automate.md
+      - "#11 Copilot Studioと管理": 04_power_platform/03_Copilot_Studio_and_Governance.md
+
+  - 05 SQL:
+      - "#12 SQL": 05_sql/01_SQL.md
+
+  - 06 データ基盤:
+      - "#13 データ基盤の全体像とBigQuery": 06_data_platform/01_Data_Platform_and_BigQuery.md
+      - "#14 Snowflake①：読み込みとテーブル設計": 06_data_platform/02_Snowflake_Loading.md
+      - "#15 Snowflake②：変換処理と運用": 06_data_platform/03_Snowflake_Transform.md
+      - "#16 Databricks": 06_data_platform/04_Databricks.md
+
+  - 07 BI:
+      - "#17 Power BIとデータ可視化の基本": 07_bi/01_Power_BI_and_Visualization.md
+      - "#18 Tableau①：基本のグラフ": 07_bi/02_Tableau_Basics.md
+      - "#19 Tableau②：ダッシュボード": 07_bi/03_Tableau_Dashboard.md
+      - "#20 Data Studio（旧 Looker Studio）": 07_bi/04_Data_Studio.md
+
+  - 08 総合演習:
+      - "#21 設計とデータの収集": 08_integration/01_Design_and_Collection.md
+      - "#22 データの加工と可視化": 08_integration/02_Processing_and_Visualization.md
+      - "#23 運用設計・発表・スキルシート": 08_integration/03_Operation_and_SkillSheet.md
