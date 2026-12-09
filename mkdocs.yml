@@ -1,19 +1,17 @@
 # ==========================================================================
-#  MkDocs 設定ファイル（TechXDevHub 研修教材テンプレート）
+#  MkDocs 設定ファイル（業務自動化・データ活用コース）
 #  ローカルプレビュー : mkdocs serve   → http://127.0.0.1:8000
 #  公開              : main ブランチに push すると GitHub Actions が自動デプロイ
-#
-#  ▼ テンプレートから新しいコースを作ったら、TODO の箇所を書き換える
 # ==========================================================================
 
 # --- サイト情報 ------------------------------------------------------------
-site_name: TODO コース名
-site_description: TODO コースの説明（1行）
+site_name: 業務自動化・データ活用コース
+site_description: Excel VBA・RPA・Power Platform・SQL・BI・データ基盤を全20回＋総合演習3回で学ぶ研修教材
 site_author: itGrow
 
-site_url: https://techxdevhub.github.io/TODO-repo-name/
-repo_url: https://github.com/TechXDevHub/TODO-repo-name
-repo_name: TODO-repo-name
+site_url: https://techxdevhub.github.io/automation-lessons/
+repo_url: https://github.com/TechXDevHub/automation-lessons
+repo_name: automation-lessons
 edit_uri: edit/main/docs/
 
 copyright: © itGrow — 社内研修教材
